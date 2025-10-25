@@ -10,7 +10,6 @@ import java.util.Objects;
 public class Faculty {
     private String name;
     private String color;
-
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;

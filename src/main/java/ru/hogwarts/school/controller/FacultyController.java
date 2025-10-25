@@ -26,7 +26,6 @@ public class FacultyController {
         }
         return ResponseEntity.ok(faculty);
     }
-
     @PostMapping
     public Faculty createFaculty(@RequestBody Faculty faculty){
         return facultyService.addFaculty(faculty);
